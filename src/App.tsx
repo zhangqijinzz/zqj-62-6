@@ -6,6 +6,7 @@ import ScannerPage from './pages/ScannerPage'
 import ArchivePage from './pages/ArchivePage'
 import PackingPage from './pages/PackingPage'
 import TimelinePage from './pages/TimelinePage'
+import FamilyGraphPage from './pages/FamilyGraphPage'
 import ParkourPage from './pages/ParkourPage'
 import StoriesPage from './pages/StoriesPage'
 import IdentityPage from './pages/IdentityPage'
@@ -22,6 +23,7 @@ function App() {
           <Route path="/scanner/archive" element={<ArchivePage />} />
           <Route path="/packing" element={<PackingPage />} />
           <Route path="/packing/timeline" element={<TimelinePage />} />
+          <Route path="/packing/family-graph" element={<FamilyGraphPage />} />
           <Route path="/parkour" element={<ParkourPage />} />
           <Route path="/parkour/stories" element={<StoriesPage />} />
           <Route path="/identity" element={<IdentityPage />} />

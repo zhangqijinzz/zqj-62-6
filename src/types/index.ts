@@ -49,6 +49,16 @@ export interface MovingRecord {
   moveDate: string
   description: string
   items: PackedItem[]
+  memberId?: string | null
+}
+
+export interface FamilyMember {
+  id: string
+  name: string
+  relation: string
+  color: string
+  emoji: string
+  createdAt: number
 }
 
 export interface CityFragment {

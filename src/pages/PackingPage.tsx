@@ -1,7 +1,7 @@
 import { useState, useMemo, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { Package, RotateCcw, Clock, CheckCircle2, X } from 'lucide-react'
+import { Package, RotateCcw, Clock, CheckCircle2, X, Users } from 'lucide-react'
 import PageWrapper from '@/components/PageWrapper'
 import Tape from '@/components/Tape'
 import { useAppStore } from '@/store/useAppStore'
@@ -151,14 +151,24 @@ export default function PackingPage() {
           在有限的纸箱空间里，选择你最想带走的记忆
         </p>
         {movingRecords.length > 0 && (
-          <Link
-            to="/packing/timeline"
-            className="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-white border-3 border-ink-black font-bold text-ink-black"
-            style={{ boxShadow: '3px 3px 0 #1A1A1A' }}
-          >
-            <Clock size={18} />
-            我的搬家时间线 ({movingRecords.length})
-          </Link>
+          <div className="flex flex-wrap justify-center gap-3 mt-4">
+            <Link
+              to="/packing/timeline"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-white border-3 border-ink-black font-bold text-ink-black"
+              style={{ boxShadow: '3px 3px 0 #1A1A1A' }}
+            >
+              <Clock size={18} />
+              我的搬家时间线 ({movingRecords.length})
+            </Link>
+            <Link
+              to="/packing/family-graph"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-electric-teal text-white border-3 border-ink-black font-bold"
+              style={{ boxShadow: '3px 3px 0 #1A1A1A' }}
+            >
+              <Users size={18} />
+              家庭迁移图谱
+            </Link>
+          </div>
         )}
       </motion.div>
 
